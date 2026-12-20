@@ -1,0 +1,3 @@
+my name is shayyan.
+i am learning github and version control
+i am intresed in networking and devops.
